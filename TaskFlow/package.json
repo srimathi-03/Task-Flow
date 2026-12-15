@@ -1,0 +1,21 @@
+{
+  "name": "taskflow",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n web,api \"npm:dev --workspace=@taskflow/web\" \"npm:dev --workspace=@taskflow/api\"",
+    "build": "npm run build --workspace=@taskflow/web",
+    "lint": "npm run lint --workspace=@taskflow/web",
+    "test": "npm run test --workspace=@taskflow/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
