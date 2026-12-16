@@ -1,0 +1,34 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "TASKFLOW: start web and API",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"TaskFlow",
+				"run",
+				"dev"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "TASKFLOW: start API",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"TaskFlow",
+				"run",
+				"dev",
+				"--workspace=@taskflow/api"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
